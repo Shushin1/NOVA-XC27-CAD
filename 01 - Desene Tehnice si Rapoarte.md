@@ -58,12 +58,12 @@ status: de-verificat
 
 ## Cerințe Rapoarte (PR & TR)
 
-| Raport / Secțiune | Limită & Punctaj | Cerințe obligatorii |
-| :--- | :--- | :--- |
+| Raport / Secțiune                                           | Limită & Punctaj                       | Cerințe obligatorii                                                                                                                                                                                                                                           |
+| :---------------------------------------------------------- | :------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Preliminary Report** (<mark class="hl-blue">01/03</mark>) | Max. 2 pag. A4 + 8 figuri · **10 pct** | Configurație, materiale, organizare, dificultăți, pași următori, stabilitate longitudinală, mase preliminare (`-5 pct` fără imagini conceptuale; [[XC_27_TR_V1.03_CAD_Highlighted.pdf#page=15\|p.15]], [[XC_27_TR_V1.03_CAD_Highlighted.pdf#page=36\|p.36]]). |
-| **Technical Report** (<mark class="hl-red">01/05</mark>) | Max. 30 pag. A4 · **125 pct** | Font `11 pt`, margini `2.5 cm` st/dr/sus & `2.0 cm` jos *(fără copertă, cuprins, nomenclatură, anexe)*; declarare [[04 - Propulsie si Electronica#^motor-standard\|model elice]]. |
-| **Structural Design (în TR)** | <mark class="hl-blue">25 pct</mark> | Materiale + proprietăți, iterații structurale per componentă, tipologie, îmbinări, mase finale, **încovoiere statică aripă + diagramă manevră** (<mark class="hl-green">FEA punctat pozitiv</mark>). |
-| **Alte secțiuni TR** | 35 + 10 + 60 pct | *Aerodynamic Design* (35), *Manufacturing* (10), *Appendix I Budget* ([[06 - Structura, Buget si Penalizari#^buget-450\|≤ 450 €]]), *Appendix II Drawings* (60). |
+| **Technical Report** (<mark class="hl-red">01/05</mark>)    | Max. 30 pag. A4 · **125 pct**          | Font `11 pt`, margini `2.5 cm` st/dr/sus & `2.0 cm` jos *(fără copertă, cuprins, nomenclatură, anexe)*; declarare [[04 - Propulsie si Electronica#^motor-standard\|model elice]].                                                                             |
+| **Structural Design (în TR)**                               | <mark class="hl-blue">25 pct</mark>    | Materiale + proprietăți, iterații structurale per componentă, tipologie, îmbinări, mase finale, **încovoiere statică aripă + diagramă manevră** (<mark class="hl-green">FEA punctat pozitiv</mark>).                                                          |
+| **Alte secțiuni TR**                                        | 35 + 10 + 60 pct                       | *Aerodynamic Design* (35), *Manufacturing* (10), *Appendix I Budget* ([[06 - Structura, Buget si Penalizari#^buget-450\|≤ 450 €]]), *Appendix II Drawings* (60).                                                                                              |
 
 ^cerinte-rapoarte
 
