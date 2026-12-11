@@ -1,0 +1,35 @@
+{
+	"nodes":[
+		{"id":"grp-geometrie","type":"group","x":-920,"y":-300,"width":520,"height":640,"color":"4","label":"1. Geometrie & Livrabile"},
+		{"id":"grp-sisteme","type":"group","x":400,"y":-440,"width":520,"height":920,"color":"6","label":"2. Sisteme & Misiune"},
+		{"id":"grp-structura","type":"group","x":-540,"y":560,"width":1080,"height":320,"color":"1","label":"3. Structură & Control Proiect"},
+		{"id":"node-rezumat","type":"file","file":"Rezumat CAD - Esential pe Categorii.md","x":-220,"y":-480,"width":440,"height":200,"color":"3"},
+		{"id":"node-moc","type":"file","file":"00 - Cuprins - XC27 Proiectare CAD.md","x":-220,"y":-220,"width":440,"height":220,"color":"5"},
+		{"id":"node-pdf","type":"file","file":"Attachments/XC_27_TR_V1.03_CAD_Highlighted.pdf","x":-220,"y":60,"width":440,"height":200,"color":"2"},
+		{"id":"node-01","type":"file","file":"01 - Desene Tehnice si Rapoarte.md","x":-880,"y":-220,"width":440,"height":220},
+		{"id":"node-02","type":"file","file":"02 - Cutie Transport si Modularitate.md","x":-880,"y":60,"width":440,"height":220},
+		{"id":"node-03","type":"file","file":"03 - Integrare Cutie Telemetrie.md","x":440,"y":-360,"width":440,"height":220},
+		{"id":"node-04","type":"file","file":"04 - Propulsie si Electronica.md","x":440,"y":-80,"width":440,"height":220},
+		{"id":"node-05","type":"file","file":"05 - Payload Bay, CG si Pitstop.md","x":440,"y":200,"width":440,"height":220},
+		{"id":"node-06","type":"file","file":"06 - Structura, Buget si Penalizari.md","x":-500,"y":630,"width":460,"height":210},
+		{"id":"node-07","type":"file","file":"07 - Dashboard Mase, Buget si Subansamble.md","x":40,"y":630,"width":460,"height":210}
+	],
+	"edges":[
+		{"id":"edge-rez-moc","fromNode":"node-rezumat","fromSide":"bottom","toNode":"node-moc","toSide":"top","label":"One-Pager 8 Categorii"},
+		{"id":"edge-pdf-moc","fromNode":"node-pdf","fromSide":"top","toNode":"node-moc","toSide":"bottom","label":"Regulament Adnotat v1.03"},
+		{"id":"edge-moc-geo","fromNode":"node-moc","fromSide":"left","toNode":"grp-geometrie","toSide":"right","label":"Design Freeze 01/05"},
+		{"id":"edge-moc-sis","fromNode":"node-moc","fromSide":"right","toNode":"grp-sisteme","toSide":"left","label":"Constrângeri Misiune"},
+		{"id":"edge-pdf-str","fromNode":"node-pdf","fromSide":"bottom","toNode":"grp-structura","toSide":"top","label":"Buget 450 € & Test 10 cm"},
+		{"id":"edge-02-01","fromNode":"node-02","fromSide":"top","toNode":"node-01","toSide":"bottom","label":"Packing Planșa 3–4"},
+		{"id":"edge-05-02","fromNode":"node-05","fromSide":"left","toNode":"node-02","toSide":"right","label":"Cote 1300 mm"},
+		{"id":"edge-03-04","fromNode":"node-03","fromSide":"bottom","toNode":"node-04","toSide":"top","label":"XT60 pas 50 mm"},
+		{"id":"edge-03-05","fromNode":"node-03","fromSide":"right","toNode":"node-05","toSide":"right","label":"Keep-out 20° & Arming"},
+		{"id":"edge-05-06","fromNode":"node-05","fromSide":"bottom","toNode":"node-06","toSide":"top","label":"CG gol/plin"},
+		{"id":"edge-06-07","fromNode":"node-06","fromSide":"right","toNode":"node-07","toSide":"left","label":"Audit OEW & 450 €"},
+		{"id":"edge-01-07","fromNode":"node-01","fromSide":"bottom","toNode":"node-07","toSide":"top","label":"Design Freeze 01/05"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

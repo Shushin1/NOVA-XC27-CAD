@@ -1,0 +1,32 @@
+# ==========================================================================
+# Obsidian Git — .gitignore optimizat pentru colaborare în echipă (NOVA UPB)
+# Păstrează: .obsidian/snippets/, community-plugins.json, core-plugins.json,
+#            appearance.json, graph.json, types.json și setările utile.
+# ==========================================================================
+
+# Stări locale de fereastră & cache Obsidian (generează conflicte Git)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/cache/
+.obsidian/plugins/obsidian-git/data.json
+
+# Coș de gunoi Obsidian
+.trash/
+
+# Fișiere temporare OS & Office
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Python cache, scripturi auxiliare & exporturi externe (nu țin strict de vault)
+__pycache__/
+*.py[cod]
+export_word.py
+*.docx
+Attachments/XC_27_TR_V1.03.pdf
+*.tmp
+*.log
